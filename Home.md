@@ -1,2 +1,3 @@
 Welcome to the indianatools wiki!
-[Isso é legal](Outra Página)
+
+[[Link para outra página | Outra página]]
